@@ -1,0 +1,848 @@
+[ERROR] 2026-04-08 17:18:22 log 55540 1648 Internal Server Error: /
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\urls\base.py", line 81, in reverse
+    extra, resolver = resolver.namespace_dict[ns]
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^
+KeyError: 'djdt'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\middleware.py", line 151, in __call__
+    return self._postprocess(request, response, toolbar)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\middleware.py", line 195, in _postprocess
+    rendered = toolbar.render_toolbar()
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\toolbar.py", line 103, in render_toolbar
+    return render_to_string("debug_toolbar/base.html", context)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 172, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 1018, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 979, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\defaulttags.py", line 327, in render
+    return nodelist.render(context)
+           ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 1018, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 979, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\urls\base.py", line 92, in reverse
+    raise NoReverseMatch("%s is not a registered namespace" % key)
+django.urls.exceptions.NoReverseMatch: 'djdt' is not a registered namespace
+[ERROR] 2026-04-08 17:18:23 log 55540 16160 Internal Server Error: /favicon.ico
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\urls\base.py", line 81, in reverse
+    extra, resolver = resolver.namespace_dict[ns]
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^
+KeyError: 'djdt'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\middleware.py", line 151, in __call__
+    return self._postprocess(request, response, toolbar)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\middleware.py", line 195, in _postprocess
+    rendered = toolbar.render_toolbar()
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\toolbar.py", line 103, in render_toolbar
+    return render_to_string("debug_toolbar/base.html", context)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 172, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 1018, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 979, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\defaulttags.py", line 327, in render
+    return nodelist.render(context)
+           ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 1018, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 979, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\urls\base.py", line 92, in reverse
+    raise NoReverseMatch("%s is not a registered namespace" % key)
+django.urls.exceptions.NoReverseMatch: 'djdt' is not a registered namespace
+[ERROR] 2026-04-08 17:18:27 log 55540 9084 Internal Server Error: /admin
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\urls\base.py", line 81, in reverse
+    extra, resolver = resolver.namespace_dict[ns]
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^
+KeyError: 'djdt'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\middleware.py", line 151, in __call__
+    return self._postprocess(request, response, toolbar)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\middleware.py", line 195, in _postprocess
+    rendered = toolbar.render_toolbar()
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\toolbar.py", line 103, in render_toolbar
+    return render_to_string("debug_toolbar/base.html", context)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 172, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 1018, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 979, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\defaulttags.py", line 327, in render
+    return nodelist.render(context)
+           ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 1018, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 979, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\urls\base.py", line 92, in reverse
+    raise NoReverseMatch("%s is not a registered namespace" % key)
+django.urls.exceptions.NoReverseMatch: 'djdt' is not a registered namespace
+[ERROR] 2026-04-08 17:18:30 log 55540 10528 Internal Server Error: /admin
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\urls\base.py", line 81, in reverse
+    extra, resolver = resolver.namespace_dict[ns]
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^
+KeyError: 'djdt'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\middleware.py", line 151, in __call__
+    return self._postprocess(request, response, toolbar)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\middleware.py", line 195, in _postprocess
+    rendered = toolbar.render_toolbar()
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\toolbar.py", line 103, in render_toolbar
+    return render_to_string("debug_toolbar/base.html", context)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 172, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 1018, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 979, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\defaulttags.py", line 327, in render
+    return nodelist.render(context)
+           ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 1018, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 979, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\urls\base.py", line 92, in reverse
+    raise NoReverseMatch("%s is not a registered namespace" % key)
+django.urls.exceptions.NoReverseMatch: 'djdt' is not a registered namespace
+[ERROR] 2026-04-08 17:18:30 log 55540 7432 Internal Server Error: /favicon.ico
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\urls\base.py", line 81, in reverse
+    extra, resolver = resolver.namespace_dict[ns]
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^
+KeyError: 'djdt'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\middleware.py", line 151, in __call__
+    return self._postprocess(request, response, toolbar)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\middleware.py", line 195, in _postprocess
+    rendered = toolbar.render_toolbar()
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\toolbar.py", line 103, in render_toolbar
+    return render_to_string("debug_toolbar/base.html", context)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 172, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 1018, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 979, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\defaulttags.py", line 327, in render
+    return nodelist.render(context)
+           ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 1018, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\base.py", line 979, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\template\defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\urls\base.py", line 92, in reverse
+    raise NoReverseMatch("%s is not a registered namespace" % key)
+django.urls.exceptions.NoReverseMatch: 'djdt' is not a registered namespace
+[ERROR] 2026-04-08 17:19:54 log 58064 38036 Internal Server Error: /admin/login/
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\urls\base.py", line 81, in reverse
+    extra, resolver = resolver.namespace_dict[ns]
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^
+KeyError: 'two_factor'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\two_factor\admin.py", line 58, in login
+    return redirect_to_login(redirect_to)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\auth\views.py", line 184, in redirect_to_login
+    resolved_url = resolve_url(login_url or settings.LOGIN_URL)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\shortcuts.py", line 184, in resolve_url
+    return reverse(to, args=args, kwargs=kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\urls\base.py", line 92, in reverse
+    raise NoReverseMatch("%s is not a registered namespace" % key)
+django.urls.exceptions.NoReverseMatch: 'two_factor' is not a registered namespace
+[ERROR] 2026-04-08 17:38:09 log 15536 45716 Internal Server Error: /admin/login/
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django_redis\cache.py", line 29, in _decorator
+    return method(self, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django_redis\cache.py", line 138, in has_key
+    return self.client.has_key(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django_redis\client\default.py", line 740, in has_key
+    raise ConnectionInterrupted(connection=client) from e
+django_redis.exceptions.ConnectionInterrupted: Redis ConnectionError: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\sites.py", line 449, in login
+    return LoginView.as_view(**defaults)(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\views\decorators\debug.py", line 143, in sensitive_post_parameters_wrapper
+    return view(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\auth\views.py", line 89, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\views\generic\base.py", line 144, in dispatch
+    return handler(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\views\generic\edit.py", line 151, in post
+    return self.form_valid(form)
+           ~~~~~~~~~~~~~~~^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\auth\views.py", line 108, in form_valid
+    auth_login(self.request, form.get_user())
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\auth\__init__.py", line 187, in login
+    request.session.cycle_key()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 432, in cycle_key
+    self.create()
+    ~~~~~~~~~~~^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\sessions\backends\db.py", line 70, in create
+    self._session_key = self._get_new_session_key()
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 196, in _get_new_session_key
+    if not self.exists(session_key):
+           ~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\sessions\backends\cached_db.py", line 77, in exists
+    and (self.cache_key_prefix + session_key) in self._cache
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\core\cache\backends\base.py", line 301, in __contains__
+    return self.has_key(key)
+           ~~~~~~~~~~~~^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\panels\cache.py", line 42, in wrapper
+    return panel._record_call(cache, alias, name, original_method, args, kwargs)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\panels\cache.py", line 154, in _record_call
+    value = original_method(*args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django_redis\cache.py", line 36, in _decorator
+    raise e.__cause__  # noqa: B904
+    ^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django_redis\client\default.py", line 738, in has_key
+    return client.exists(key) == 1
+           ~~~~~~~~~~~~~^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\redis\commands\core.py", line 1916, in exists
+    return self.execute_command("EXISTS", *names, keys=names)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\redis\client.py", line 716, in execute_command
+    return self._execute_command(*args, **options)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\redis\client.py", line 722, in _execute_command
+    conn = self.connection or pool.get_connection()
+                              ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\redis\utils.py", line 236, in wrapper
+    return func(*args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\redis\connection.py", line 3041, in get_connection
+    connection.connect()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\redis\connection.py", line 976, in connect
+    self.retry.call_with_retry(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        lambda: self.connect_check_health(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        lambda error: self.disconnect(error),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\redis\retry.py", line 132, in call_with_retry
+    raise error
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\redis\retry.py", line 120, in call_with_retry
+    return do()
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\redis\connection.py", line 977, in <lambda>
+    lambda: self.connect_check_health(
+            ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        check_health=True, retry_socket_connect=False
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\redis\connection.py", line 1025, in connect_check_health
+    raise e
+redis.exceptions.ConnectionError: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.
+[ERROR] 2026-04-09 16:26:56 log 46340 25912 Internal Server Error: /admin/beneficiaries/farmer/add/
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+psycopg2.errors.UniqueViolation: duplicate key value violates unique constraint "beneficiaries_farmer_national_id_hash_key"
+DETAIL:  Key (national_id_hash)=() already exists.
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 720, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\sites.py", line 246, in inner
+    return view(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 1985, in add_view
+    return self.changeform_view(request, None, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 1844, in changeform_view
+    return self._changeform_view(request, object_id, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 1895, in _changeform_view
+    self.save_model(request, new_object, form, not add)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 1315, in save_model
+    obj.save()
+    ~~~~~~~~^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\base.py", line 902, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\base.py", line 1008, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+        cls._base_manager, using, fields, returning_fields, raw
+    )
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\base.py", line 1210, in _do_insert
+    return manager._insert(
+           ~~~~~~~~~~~~~~~^
+        [self],
+        ^^^^^^^
+    ...<3 lines>...
+        raw=raw,
+        ^^^^^^^^
+    )
+    ^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\query.py", line 1873, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\sql\compiler.py", line 1882, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\panels\sql\tracking.py", line 243, in execute
+    return self._record(super().execute, sql, params)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\panels\sql\tracking.py", line 164, in _record
+    return method(sql, params)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+django.db.utils.IntegrityError: duplicate key value violates unique constraint "beneficiaries_farmer_national_id_hash_key"
+DETAIL:  Key (national_id_hash)=() already exists.
+
+[ERROR] 2026-04-09 16:27:45 log 46340 25912 Internal Server Error: /admin/beneficiaries/farmer/add/
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+psycopg2.errors.UniqueViolation: duplicate key value violates unique constraint "beneficiaries_farmer_national_id_hash_key"
+DETAIL:  Key (national_id_hash)=() already exists.
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 720, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\sites.py", line 246, in inner
+    return view(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 1985, in add_view
+    return self.changeform_view(request, None, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 1844, in changeform_view
+    return self._changeform_view(request, object_id, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 1895, in _changeform_view
+    self.save_model(request, new_object, form, not add)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 1315, in save_model
+    obj.save()
+    ~~~~~~~~^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\base.py", line 902, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\base.py", line 1008, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+        cls._base_manager, using, fields, returning_fields, raw
+    )
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\base.py", line 1210, in _do_insert
+    return manager._insert(
+           ~~~~~~~~~~~~~~~^
+        [self],
+        ^^^^^^^
+    ...<3 lines>...
+        raw=raw,
+        ^^^^^^^^
+    )
+    ^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\query.py", line 1873, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\sql\compiler.py", line 1882, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\panels\sql\tracking.py", line 243, in execute
+    return self._record(super().execute, sql, params)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\panels\sql\tracking.py", line 164, in _record
+    return method(sql, params)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+django.db.utils.IntegrityError: duplicate key value violates unique constraint "beneficiaries_farmer_national_id_hash_key"
+DETAIL:  Key (national_id_hash)=() already exists.
+
+[ERROR] 2026-04-09 17:12:37 log 29592 40220 Internal Server Error: /admin/beneficiaries/farmer/add/
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+psycopg2.errors.UniqueViolation: duplicate key value violates unique constraint "beneficiaries_farmer_national_id_key"
+DETAIL:  Key (national_id)=() already exists.
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 720, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\sites.py", line 246, in inner
+    return view(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 1985, in add_view
+    return self.changeform_view(request, None, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 1844, in changeform_view
+    return self._changeform_view(request, object_id, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 1895, in _changeform_view
+    self.save_model(request, new_object, form, not add)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 1315, in save_model
+    obj.save()
+    ~~~~~~~~^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\base.py", line 902, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\base.py", line 1008, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+        cls._base_manager, using, fields, returning_fields, raw
+    )
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\base.py", line 1210, in _do_insert
+    return manager._insert(
+           ~~~~~~~~~~~~~~~^
+        [self],
+        ^^^^^^^
+    ...<3 lines>...
+        raw=raw,
+        ^^^^^^^^
+    )
+    ^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\query.py", line 1873, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\sql\compiler.py", line 1882, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\panels\sql\tracking.py", line 243, in execute
+    return self._record(super().execute, sql, params)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\panels\sql\tracking.py", line 164, in _record
+    return method(sql, params)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+django.db.utils.IntegrityError: duplicate key value violates unique constraint "beneficiaries_farmer_national_id_key"
+DETAIL:  Key (national_id)=() already exists.
+
+[ERROR] 2026-04-09 17:13:05 log 29592 40220 Internal Server Error: /admin/beneficiaries/farmer/add/
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+psycopg2.errors.UniqueViolation: duplicate key value violates unique constraint "beneficiaries_farmer_national_id_key"
+DETAIL:  Key (national_id)=() already exists.
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 720, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\sites.py", line 246, in inner
+    return view(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 1985, in add_view
+    return self.changeform_view(request, None, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 1844, in changeform_view
+    return self._changeform_view(request, object_id, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 1895, in _changeform_view
+    self.save_model(request, new_object, form, not add)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\contrib\admin\options.py", line 1315, in save_model
+    obj.save()
+    ~~~~~~~~^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\base.py", line 902, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\base.py", line 1008, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+        cls._base_manager, using, fields, returning_fields, raw
+    )
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\base.py", line 1210, in _do_insert
+    return manager._insert(
+           ~~~~~~~~~~~~~~~^
+        [self],
+        ^^^^^^^
+    ...<3 lines>...
+        raw=raw,
+        ^^^^^^^^
+    )
+    ^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\query.py", line 1873, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\models\sql\compiler.py", line 1882, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\panels\sql\tracking.py", line 243, in execute
+    return self._record(super().execute, sql, params)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\debug_toolbar\panels\sql\tracking.py", line 164, in _record
+    return method(sql, params)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\Documents\SMS\Katumani - DCAS\code\AdvisoryHub\aenv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+django.db.utils.IntegrityError: duplicate key value violates unique constraint "beneficiaries_farmer_national_id_key"
+DETAIL:  Key (national_id)=() already exists.
+

@@ -1,0 +1,13 @@
+[DPA_AUDIT] 2026-04-08 17:21:47 | SLOW_REQUEST | POST /admin/login/ | Duration: 4.15s | Status: 200
+[DPA_AUDIT] 2026-04-08 17:22:06 | SLOW_REQUEST | POST /admin/login/ | Duration: 2.04s | Status: 200
+[DPA_AUDIT] 2026-04-08 17:22:08 | SLOW_REQUEST | POST /admin/login/ | Duration: 2.11s | Status: 200
+[DPA_AUDIT] 2026-04-08 17:38:09 | SLOW_REQUEST | POST /admin/login/ | Duration: 6.84s | Status: 500
+[DPA_AUDIT] 2026-04-08 17:48:03 | SLOW_REQUEST | POST /admin/login/ | Duration: 1.96s | Status: 302
+[DPA_AUDIT] 2026-04-09 14:48:20 | SLOW_REQUEST | POST /admin/login/ | Duration: 2.08s | Status: 302
+[DPA_AUDIT] 2026-04-09 15:48:41 | SLOW_REQUEST | POST /admin/staff/staff/add/ | Duration: 1.43s | Status: 302
+[DPA_AUDIT] 2026-04-09 15:49:16 | SLOW_REQUEST | POST /admin/staff/staff/add/ | Duration: 1.32s | Status: 302
+[DPA_AUDIT] 2026-04-09 16:53:15 | SLOW_REQUEST | POST /admin/login/ | Duration: 1.40s | Status: 302
+[DPA_AUDIT] 2026-04-09 16:59:11 | SLOW_REQUEST | POST /admin/login/ | Duration: 1.33s | Status: 302
+[DPA_AUDIT] 2026-04-09 17:05:38 | SLOW_REQUEST | POST /admin/staff/staff/add/ | Duration: 1.24s | Status: 302
+[DPA_AUDIT] 2026-04-09 17:28:37 | SLOW_REQUEST | POST /admin/login/ | Duration: 1.43s | Status: 302
+[DPA_AUDIT] 2026-04-09 17:28:38 | SLOW_REQUEST | POST /admin/login/ | Duration: 1.44s | Status: 302
