@@ -4051,3 +4051,25 @@
 [INFO] 2026-04-09 17:53:13 apps 49068 11176 AXES: BEGIN version 8.3.1, blocking by ip_address
 [INFO] 2026-04-09 17:53:13 autoreload 49068 11176 Watching for file changes with StatReloader
 [INFO] 2026-04-09 17:53:13 autoreload 49068 11176 Watching for file changes with StatReloader
+[INFO] 2026-04-09 17:53:18 basehttp 49068 13140 "GET /admin/agriculture/croptype/ HTTP/1.1" 302 0
+[INFO] 2026-04-09 17:53:18 basehttp 49068 13140 "GET /admin/agriculture/croptype/ HTTP/1.1" 302 0
+[INFO] 2026-04-09 17:53:18 basehttp 49068 13140 "GET /admin/login/?next=/admin/agriculture/croptype/ HTTP/1.1" 200 16804
+[INFO] 2026-04-09 17:53:18 basehttp 49068 13140 "GET /admin/login/?next=/admin/agriculture/croptype/ HTTP/1.1" 200 16804
+[INFO] 2026-04-09 17:53:18 basehttp 49068 13140 "GET /static/admin/css/login.css HTTP/1.1" 304 0
+[INFO] 2026-04-09 17:53:18 basehttp 49068 13140 "GET /static/admin/css/login.css HTTP/1.1" 304 0
+[INFO] 2026-04-09 17:53:37 database 49068 13140 AXES: Successful login by {username: "********************", ip_address: "********************", user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36", path_info: "/admin/login/"}.
+[INFO] 2026-04-09 17:53:37 database 49068 13140 AXES: Cleaned up 0 expired access attempts from database that were older than 2026-04-09 14:23:36.290678+00:00
+[INFO] 2026-04-09 17:53:37 database 49068 13140 AXES: Reset 0 access attempts from database.
+[INFO] 2026-04-09 17:53:37 database 49068 13140 AXES: Deleted 0 failed login attempts by {username: "********************", ip_address: "********************", user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36", path_info: "/admin/login/"} from database.
+[INFO] 2026-04-09 17:53:37 basehttp 49068 13140 "POST /admin/login/?next=/admin/agriculture/croptype/ HTTP/1.1" 302 0
+[INFO] 2026-04-09 17:53:37 basehttp 49068 13140 "POST /admin/login/?next=/admin/agriculture/croptype/ HTTP/1.1" 302 0
+[INFO] 2026-04-09 17:53:38 basehttp 49068 13140 "GET /admin/agriculture/croptype/ HTTP/1.1" 200 62314
+[INFO] 2026-04-09 17:53:38 basehttp 49068 13140 "GET /admin/agriculture/croptype/ HTTP/1.1" 200 62314
+[INFO] 2026-04-09 17:53:38 basehttp 49068 13140 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+[INFO] 2026-04-09 17:53:38 basehttp 49068 13140 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+[INFO] 2026-04-09 17:54:12 basehttp 49068 13140 "GET /admin/agriculture/croptype/defc1d83-b7a5-447c-ad1b-f4e30c716d80/change/ HTTP/1.1" 200 67226
+[INFO] 2026-04-09 17:54:12 basehttp 49068 13140 "GET /admin/agriculture/croptype/defc1d83-b7a5-447c-ad1b-f4e30c716d80/change/ HTTP/1.1" 200 67226
+[INFO] 2026-04-09 17:54:12 basehttp 49068 13140 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+[INFO] 2026-04-09 17:54:12 basehttp 49068 13140 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+[INFO] 2026-04-09 17:54:15 basehttp 49068 13140 "GET /admin/agriculture/croptype/ HTTP/1.1" 200 62314
+[INFO] 2026-04-09 17:54:15 basehttp 49068 13140 "GET /admin/agriculture/croptype/ HTTP/1.1" 200 62314
